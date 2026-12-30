@@ -159,7 +159,7 @@ async def send_graph(
         await update.message.reply_photo(
             photo=InputFile(
                 graph_image,
-                filename="masturbation_trend.png",
+                filename="subject_trend.png",
             ),
             caption=(
                 "📈 Subject Trend\n\n"
