@@ -50,7 +50,7 @@ async def show_graph_menu(
     await asyncio.to_thread(functools.partial(set_user_state, update, context, GRAPH_TIMELINE))
 
     await update.message.reply_text(
-        "📈 Masturbation Trend\n\n"
+        "📈 Subject Trend\n\n"
         "This graph shows the recorded "
         "frequency over time.\n\n"
         "Choose the time range:",
