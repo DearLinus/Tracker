@@ -162,7 +162,7 @@ async def send_graph(
                 filename="masturbation_trend.png",
             ),
             caption=(
-                "📈 Masturbation Trend\n\n"
+                "📈 Subject Trend\n\n"
                 f"Time range: {timeline_name}\n"
                 f"Theme: {theme.capitalize()}"
             ),
