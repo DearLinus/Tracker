@@ -193,7 +193,7 @@ async def test_photo_is_sent_with_correct_filename(update, context, deps):
     photo = update.message.reply_photo.call_args.kwargs["photo"]
 
     assert isinstance(photo, InputFile)
-    assert photo.filename == "masturbation_trend.png"
+    assert photo.filename == "subject_trend.png"
 
 
 async def test_image_is_rewound_before_sending(update, context, deps):
