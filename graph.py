@@ -125,7 +125,7 @@ def create_graph(
     # -------------------------------
 
     ax.set_title(
-        "Masturbation Trend",
+        "Subject Trend",
         fontsize=16,
         fontweight="bold",
         color=text_color,
