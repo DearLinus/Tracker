@@ -81,7 +81,7 @@ GENERIC_RECORD_ERROR_MESSAGE = (
 WELCOME_MESSAGE = (
     "👋 Welcome to Daily Tracker!\n\n"
     "Daily Tracker is a personal tracker for "
-    "recording and viewing the trend of masturbation "
+    "recording and viewing the trend of subject "
     "frequency over time.\n\n"
     "You can record your daily count, review your "
     "history and statistics, and visualize your "
